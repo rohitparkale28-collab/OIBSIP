@@ -1,0 +1,13 @@
+Column,Missing_Values,Missing_Percentage,Data_Type,Unique_Values
+PassengerId,0,0.0,int64,891
+Survived,0,0.0,int64,2
+Pclass,0,0.0,int64,3
+Name,0,0.0,str,891
+Sex,0,0.0,str,2
+Age,177,19.87,float64,88
+SibSp,0,0.0,int64,7
+Parch,0,0.0,int64,7
+Ticket,0,0.0,str,681
+Fare,0,0.0,float64,248
+Cabin,687,77.1,str,147
+Embarked,2,0.22,str,3
